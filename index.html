@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DineWell</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- icon -->
+    <link
+      rel="shortcut icon"
+      href="https://icon-library.com/images/restaurants-icon/restaurants-icon-7.jpg"
+      type="image/x-icon"
+    />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg py-4"
+        style="
+          background-color: linear-gradient(
+            359.56deg,
+            rgba(196, 232, 180, 0.43) -32.94%,
+            rgba(216, 245, 204, 0) 99.61%
+          );
+        "
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand px-3 ms-3" id="logo" href="#home"
+            >DINE<span style="color: #379e0a">WELL</span></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center gap-lg-5 me-5"
+              id="nav-list"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="menu.html"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="#testimonials"
+                  >Testimonials</a
+                >
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Order&Plans
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Order Online</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#plans">Monthly Plans</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active rounded-1"
+                  id="resBTN"
+                  aria-current="page"
+                  href="reservation.html"
+                  >Reservation</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section class="section-hero" id="home">
+      <!-- <div class="hero">
+        <div class="hero-textbox">
+          <h1 class="heading-primary">Welcome to DINEWELL</h1>
+          <p class="hero-description">
+            Where Taste Meets Tradition. Enjoy delicious,freshly prepared meals
+            in an elegant ambiance.Dine in or order online
+          </p>
+          <a href="#menu" class="btn" id="menuBTN">Start eating well</a>
+          <a href="#about" class="btn" id="aboutBTN">Learn more &darr;</a>
+        </div>
+        <div class="hero-imgbox">
+          <img src="media/hero.png" alt="main image" class="hero-img" />
+        </div>
+      </div> -->
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h1 class="heading-primary">Welcome to DINEWELL</h1>
+            <p class="hero-description">
+              Where Taste Meets Tradition. Enjoy delicious,freshly prepared
+              meals in an elegant ambiance.Dine in or order online
+            </p>
+            <a href="#menu" class="btn" id="menuBTN">Start eating well</a>
+            <a href="#about" class="btn" id="aboutBTN">Learn more &darr;</a>
+          </div>
+          <div class="col-md-6 text-center">
+            <!-- <img src="media/hero.png" alt="" class="mt-2" width="90%" /> -->
+            <img
+              src="https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt=""
+              width="70%"
+              class="mt-2 rounded-2"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about" class="py-5 bg-light">
+      <div class="container my-5">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center">
+            <!-- <img
+              src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/9f/fd/19/r.jpg?w=900&h=500&s=1"
+              alt=""
+              class="img-fluid"
+            /> -->
+            <img
+              src="https://images.stockcake.com/public/a/3/4/a3401789-b552-41b5-a33e-88909caed099_large/cheerful-restaurant-team-stockcake.jpg"
+              alt=""
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-md-6">
+            <h2 class="fw-bold mb-3">
+              <span style="color: #444; font-size: 28px">About</span> DINE<span
+                style="color: #379e0a"
+                >WELL</span
+              >
+            </h2>
+            <p class="fs-4 mb-3">
+              At DineWell, we believe food is more than just a meal-its an
+              experience. We blend traditional flavours with modern techniques
+              to serve dishes that are both wholesome and delightful.
+            </p>
+            <p class="fs-4 mb-3">
+              Our chefs focus on fresh ingredients ,hygienic preparation and
+              unforgettable taste.
+            </p>
+            <p class="fs-4 mb-3">
+              <strong>Because when you eat well,you live well.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="container pt-5 pb-3">
+        <h2 class="text-center mb-5 fw-bold">Our Menu</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100 shadow">
+              <img
+                src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="..."
+                height="280px"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Grilled Chicken</h5>
+                <p class="card-text">
+                  Tender, juicy chicken breasts grilled to perfection, served
+                  with sautéed vegetables and herb butter.
+                </p>
+                <p class="fw-bold">$299</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow h-100">
+              <img
+                src="https://images.unsplash.com/photo-1634864572865-1cf8ff8bd23d?q=80&w=1934&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="..."
+                height="280px"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Veg Pasta</h5>
+                <p class="card-text">
+                  Penne pasta tossed in a rich tomato or creamy Alfredo sauce
+                  with seasonal vegetables and Italian herbs.
+                </p>
+                <p class="fw-bold">$240</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card shadow h-100">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1694141251673-1758913ade48?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                class="card-img-top"
+                alt="..."
+                height="280px"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Chicken Biryani</h5>
+                <p class="card-text">
+                  Aromatic basmati rice cooked with marinated chicken, spices,
+                  saffron, and garnished with fried onions.
+                </p>
+                <p class="fw-bold">$250</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center mt-4">
+          <a href="menu.html" id="viewBTN" class="btn px-3 py-2 rounded-2">
+            View More
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials" id="testimonials">
+      <div class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">TESTIMONIALS</h2>
+        <div class="row">
+          <div class="col-lg-5">
+            <div class="row g-2">
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-12.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-7.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-5.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-2.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-1.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://omnifood.aniqa.dev/assets/gallery/gallery-9.jpg"
+                  alt=""
+                  class="img-fluid rounded testimonial-img"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <!-- <h6>CLIENTS ABOUT US</h6> -->
+            <div class="row">
+              <div class="col-md-6">
+                <div class="card shadow mt-2">
+                  <img
+                    src="https://mighty.tools/mockmind-api/content/human/112.jpg"
+                    class="card-img-top my-3 rounded-circle image-size mx-auto d-block"
+                    alt="..."
+                    style="height: 150px; width: 150px"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title mb-3 fw-bold text-center">
+                      ABIN SONY
+                    </h5>
+                    <p class="card-text pt-3">
+                      "Impressive service and even better food. The atmosphere
+                      is relaxed yet refined, and the team was friendly without
+                      being intrusive. Highly recommend the handmade pasta—it’s
+                      worth every bite."
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow mt-2">
+                  <img
+                    src="https://mighty.tools/mockmind-api/content/human/104.jpg"
+                    class="card-img-top my-3 rounded-circle image-size mx-auto d-block"
+                    alt="..."
+                    style="height: 150px; width: 150px"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title mb-3 fw-bold text-center">TOM</h5>
+                    <p class="card-text pt-3">
+                      "Everything about this place is top-notch. The ingredients
+                      taste fresh, the menu is thoughtfully put together, and
+                      the staff clearly enjoy what they do. Clean, welcoming,
+                      and consistently excellent."
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <div class="card shadow mt-2">
+                  <img
+                    src="https://mighty.tools/mockmind-api/content/human/92.jpg"
+                    class="card-img-top my-3 rounded-circle image-size mx-auto d-block"
+                    alt="..."
+                    style="height: 150px; width: 150px"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title mb-3 fw-bold text-center">SAM</h5>
+                    <p class="card-text pt-3">
+                      “Fantastic experience from start to finish. The food was
+                      fresh,rich in flavor,and clearly made with care. The staff
+                      were professional and friendly,always checking in at the
+                      right time.Great place.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card shadow mt-2">
+                  <img
+                    src="https://mighty.tools/mockmind-api/content/human/113.jpg"
+                    class="card-img-top my-3 rounded-circle image-size mx-auto d-block"
+                    alt="..."
+                    style="height: 150px; width: 150px"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title mb-3 fw-bold text-center">JESSY</h5>
+                    <p class="card-text pt-3">
+                      “The food here is incredible—fresh, flavorful, and
+                      beautifully plated. Every dish I tried was cooked
+                      perfectly. The staff were polite, attentive, and really
+                      seemed to care. One of the best dining experience.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="plans" id="plans">
+      <div class="container py-4">
+        <h2 class="text-center mb-4 fw-bold">MONTHLY MEAL PLANS</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-5 col-lg-4 text-center">
+            <div class="card shadow mb-3 ms-4" style="width: 18rem">
+              <div class="card-body">
+                <h5 class="card-title">Everyday Feast</h5>
+                <p class="card-text"><strong>$2999</strong></p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Breakfast,Lunch & dinner</li>
+                <li class="list-group-item">7 days a week</li>
+                <li class="list-group-item">Weekly menu rotation</li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="plan-btn">Select Plan</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-5 col-lg-4 text-center">
+            <div class="card shadow ms-4" style="width: 18rem">
+              <div class="card-body">
+                <h5 class="card-title">Weekday Bites</h5>
+                <p class="card-text"><strong>$2199</strong></p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Breakfast,Lunch & Dinner</li>
+                <li class="list-group-item">5 days a week</li>
+                <li class="list-group-item">No weekends</li>
+              </ul>
+              <div class="card-body">
+                <a href="#" class="plan-btn">Select Plan</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container pt-5 pb-2">
+        <div class="row">
+          <div class="col-md-4">
+            <h2 style="font-size: 2rem; font-weight: 700">
+              DINE<span style="color: #379e0a">WELL</span>
+            </h2>
+            <p class="footer-para">
+              From cozy dine-ins to takeout that feels like home,we bring people
+              together through flavourful dishes crafted with care.Every meal is
+              a promise of quality, taset, and satisfaction.Join us at Dine Well
+              -because great food is meant to be shared.
+            </p>
+          </div>
+          <div class="col-md-3">
+            <h4>QUICK LINKS</h4>
+            <ul class="foot-links">
+              <li><a href="#home" class="foot-link">Home</a></li>
+              <li><a href="#about" class="foot-link">About</a></li>
+              <li><a href="#menu" class="foot-link">Menu</a></li>
+              <li>
+                <a href="#testimonials" class="foot-link">Testimonials</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h4 class="ms-3">RESOURCES</h4>
+            <ul class="foot-links">
+              <li class="my-3">Privacy&Policy</li>
+              <li>Help Center</li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h4 class="mb-4">CONTACT</h4>
+            <p>
+              742 Evergreen terrace,<br />
+              Springfield,IL 62704
+            </p>
+            <p>
+              312-555-0189 <br />
+              support@dinwell.com
+            </p>
+          </div>
+        </div>
+        <div class="row text-center">
+          <p>Copyright @ DineWell</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"
+  ></script>
+</html>

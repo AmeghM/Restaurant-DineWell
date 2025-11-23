@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu-DineWell</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg py-4"
+        style="
+          background-color: linear-gradient(
+            359.56deg,
+            rgba(196, 232, 180, 0.43) -32.94%,
+            rgba(216, 245, 204, 0) 99.61%
+          );
+        "
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand px-3 ms-3" id="logo" href="index.html"
+            >DINE<span style="color: #379e0a">WELL</span></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center gap-lg-5 me-5"
+              id="nav-list"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="menu.html"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="index.html#testimonials"
+                  >Testimonials</a
+                >
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Order&Plans
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Order Online</a></li>
+                  <li>
+                    <a class="dropdown-item" href="index.html#plans"
+                      >Monthly Plans</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active rounded-1"
+                  id="resBTN"
+                  aria-current="page"
+                  href="reservation.html"
+                  >Reservation</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="container py-5">
+      <h1 class="text-center mb-5 fw-bold">Our Menu</h1>
+
+      <h2 class="mb-4 mt-4">Starters</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1695558759293-24c3e448261c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Q3Jpc3B5JTIwQ2hpY2tlbiUyMFN0cmlwc3xlbnwwfHwwfHx8MA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Crispy Chicken Strips</h5>
+              <p class="card-text">
+                Crispy fried chicken tenders served with tangy garlic mayo.
+              </p>
+              <p class="fw-bold">₹220</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://images.unsplash.com/photo-1666001120694-3ebe8fd207be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Paneer Tikka</h5>
+              <p class="card-text">
+                Chunks of marinated paneer grilled to perfection with smoky
+                spices and herbs.
+              </p>
+              <p class="fw-bold">₹200</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://images.unsplash.com/photo-1627662168781-4345690f0bb3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Q2hpY2tlbiUyMFRlbmRlcnN8ZW58MHx8MHx8fDA%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Chicken Tenders</h5>
+              <p class="card-text">
+                Crispy fried chicken strips served with a tangy dipping sauce.
+              </p>
+              <p class="fw-bold">₹180</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="mb-4 mt-4">Main Courses</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100 shadow">
+            <img
+              src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Grilled Chicken</h5>
+              <p class="card-text">
+                Tender, juicy chicken breasts grilled to perfection, served with
+                sautéed vegetables and herb butter.
+              </p>
+              <p class="fw-bold">₹299</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://images.unsplash.com/photo-1634864572865-1cf8ff8bd23d?q=80&w=1934&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Veg Pasta</h5>
+              <p class="card-text">
+                Penne pasta tossed in a rich tomato or creamy Alfredo sauce with
+                seasonal vegetables and Italian herbs.
+              </p>
+              <p class="fw-bold">₹240</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1694141251673-1758913ade48?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Chicken Biryani</h5>
+              <p class="card-text">
+                Aromatic basmati rice cooked with marinated chicken, spices,
+                saffron, and garnished with fried onions.
+              </p>
+              <p class="fw-bold">₹250</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="mb-4 mt-4">Desserts</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://images.getrecipekit.com/20250325120225-how-20to-20make-20chocolate-20molten-20lava-20cake-20in-20the-20microwave.png?width=650&quality=90&"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Chocolate Lava Cake</h5>
+              <p class="card-text">
+                Warm chocolate cake with a molten center, served with a scoop of
+                vanilla ice cream.
+              </p>
+              <p class="fw-bold">₹200</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://www.kingarthurbaking.com/sites/default/files/2023-03/Tiramisu_1426.jpg"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Tiramisu</h5>
+              <p class="card-text">
+                Classic Italian dessert with layers of coffee-soaked ladyfingers
+                and mascarpone cream.
+              </p>
+              <p class="fw-bold">₹220</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow h-100">
+            <img
+              src="https://prashantcorner.com/cdn/shop/files/DakGulabJamunSR-2.jpg?v=1718083866"
+              class="card-img-top"
+              alt="..."
+              height="280px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Gulab Jamun</h5>
+              <p class="card-text">
+                Soft milk dumplings soaked in fragrant rose-cardamom syrup,
+                served warm.
+              </p>
+              <p class="fw-bold">₹110</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container pt-5 pb-2">
+        <div class="row">
+          <div class="col-md-4">
+            <h2 style="font-size: 2rem; font-weight: 700">
+              DINE<span style="color: #379e0a">WELL</span>
+            </h2>
+            <p class="footer-para">
+              From cozy dine-ins to takeout that feels like home,we bring people
+              together through flavourful dishes crafted with care.Every meal is
+              a promise of quality, taset, and satisfaction.Join us at Dine Well
+              -because great food is meant to be shared.
+            </p>
+          </div>
+          <div class="col-md-3">
+            <h4>QUICK LINKS</h4>
+            <ul class="foot-links">
+              <li><a href="index.html" class="foot-link">Home</a></li>
+              <li><a href="index.html#about" class="foot-link">About</a></li>
+              <li><a href="menu.html" class="foot-link">Menu</a></li>
+              <li>
+                <a href="index.html#testimonials" class="foot-link"
+                  >Testimonials</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-2">
+            <h4 class="ms-3">RESOURCES</h4>
+            <ul class="foot-links">
+              <li class="my-3">Privacy&Policy</li>
+              <li>Help Center</li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h4 class="mb-4">CONTACT</h4>
+            <p>
+              742 Evergreen terrace,<br />
+              Springfield,IL 62704
+            </p>
+            <p>
+              312-555-0189 <br />
+              support@dinwell.com
+            </p>
+          </div>
+        </div>
+        <div class="row text-center">
+          <p>Copyright @ DineWell</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reserve-DineWell</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 2.5rem;
+      }
+      .form-label {
+        font-weight: 600;
+      }
+      .form-container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg py-4"
+        style="
+          background-color: linear-gradient(
+            359.56deg,
+            rgba(196, 232, 180, 0.43) -32.94%,
+            rgba(216, 245, 204, 0) 99.61%
+          );
+        "
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand px-3 ms-3" id="logo" href="index.html"
+            >DINE<span style="color: #379e0a">WELL</span></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-lg-center gap-lg-5 me-5"
+              id="nav-list"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="menu.html"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="index.html#testimonials"
+                  >Testimonials</a
+                >
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Order&Plans
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Order Online</a></li>
+                  <li>
+                    <a class="dropdown-item" href="index.html#plans"
+                      >Monthly Plans</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <!-- <li class="nav-item">
+                <a
+                  class="nav-link active rounded-1"
+                  id="resBTN"
+                  aria-current="page"
+                  href="reservation.html"
+                  >Reservation</a
+                >
+              </li> -->
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="container form-container">
+      <h2>RESERVATION</h2>
+      <form action="">
+        <div class="mb-3">
+          <label for="people" class="form-label">Number of People</label>
+          <select class="form-select" id="people" required>
+            <option selected disabled value="">Number of People</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5+</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="date" class="form-label">Date</label>
+          <input type="date" class="form-control" id="date" required />
+        </div>
+        <div class="mb-3">
+          <label for="time" class="form-label">Time</label>
+          <select class="form-select" id="time">
+            <option selected disabled value="">Select Time</option>
+            <option>8:00 AM</option>
+            <option>8:30 AM</option>
+            <option>9:00 AM</option>
+            <option>1:00 PM</option>
+            <option>1:30 PM</option>
+            <option>2:00 PM</option>
+            <option>2:30 PM</option>
+            <option>7:00 PM</option>
+            <option>8:00 PM</option>
+          </select>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-dark text-center">
+            FIND A TABLE
+          </button>
+        </div>
+      </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
